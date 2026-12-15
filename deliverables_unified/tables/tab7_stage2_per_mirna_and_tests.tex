@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.1pt}
+\caption{Stage~2 per-miRNA Pearson $r$ and Spearman $\rho$ across all seven unseen \texttt{McGeary2019} HeLa test miRNAs (reporting both $N_{\text{full}}$ and TargetScan-aligned $N_{\text{TS}}$; \texttt{scanMiR} denotes panel-centered base-2 $\log_2$ repression) alongside few-cluster-valid \textbf{Webb 6-point restricted wild cluster bootstrap} inference ($B = 9{,}999$; studentized two-way CGM $V_3$ $t$-statistic on uncentered per-pair influence scores under $H_0$ clustered on the miRNA axis) \citep{cameron2011twoway,kline2012score,mackinnon2021wild,mackinnon2023cluster,webb2023reworking} for HeLa ($G=7$) and \texttt{GSE140218} HEK293FT ($G=12$, $G=10$ seed-disjoint, and 4-axis Seed+UTR-disjoint).}
+\label{tab:stage2_per_mirna}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrrcccccccc}
+\toprule
+\textbf{Unseen Test miRNA} & \textbf{$N_{\text{full}}$} & \textbf{$N_{\text{TS}}$} & \textbf{GT $r$} & \textbf{MB2 $r$} & \textbf{scanMiR $r$} & \textbf{TS7/8 $r$*} & \textbf{GT $\rho$} & \textbf{MB2 $\rho$} & \textbf{scanMiR $\rho$} & \textbf{TS7/8 $\rho$*} \\
+\midrule
+\texttt{hsa-let-7c-5p} & 7,965 & 5,943 & \textbf{0.3172} & 0.3157 & 0.3043 & 0.2798 & \textbf{0.1948} & 0.1820 & 0.2191 & 0.1896 \\
+\texttt{hsa-miR-103a-3p} & 7,457 & 5,378 & \textbf{0.3164} & 0.3153 & 0.2357 & 0.2781 & \textbf{0.2317} & 0.2227 & 0.2075 & 0.1928 \\
+\texttt{hsa-miR-106b-5p} & 7,867 & 5,559 & \textbf{0.3920} & 0.3893 & 0.3213 & 0.4019 & \textbf{0.2611} & 0.2517 & 0.2027 & 0.2444 \\
+\texttt{hsa-miR-16-5p} & 7,882 & 5,658 & \textbf{0.3224} & 0.3207 & 0.3099 & 0.2871 & \textbf{0.3018} & 0.2724 & 0.2708 & 0.2251 \\
+\texttt{hsa-miR-200a-3p} & 7,889 & 5,769 & \textbf{0.3757} & 0.3647 & 0.3784 & 0.3781 & \textbf{0.2568} & 0.2499 & 0.3066 & 0.2692 \\
+\texttt{hsa-miR-200b-3p} & 7,923 & 5,782 & \textbf{0.3126} & 0.2742 & 0.2260 & 0.3257 & \textbf{0.2286} & 0.1607 & 0.1224 & 0.1600 \\
+\texttt{hsa-miR-215-5p} & 7,937 & 5,940 & \textbf{0.2788} & 0.2601 & 0.1173 & 0.2790 & \textbf{0.1137} & 0.0995 & 0.0374 & 0.1939 \\
+\midrule
+\multicolumn{11}{l}{\textbf{Webb 6-Point Restricted Wild Cluster Bootstrap ($B=9{,}999$, Studentized CGM $V_3$ $t$-Statistic Under $H_0$)}} \\
+\multicolumn{5}{l}{\textbf{Comparison [Cohort, miRNA Clusters $G$]}} & \multicolumn{2}{c}{\textbf{$\Delta r$ ($p_{\text{WCR}}$)}} & \multicolumn{2}{c}{\textbf{$\Delta\rho$ ($p_{\text{WCR}}$)}} & \multicolumn{2}{c}{\textbf{$\Delta R^2$ ($p_{\text{WCR}}$)}} \\
+\multicolumn{5}{l}{GT vs. miRBind2-3UTR V4 [HeLa Full, G=7]} & \multicolumn{2}{c}{+0.0044 (0.5872)} & \multicolumn{2}{c}{+0.0245 (0.0110)} & \multicolumn{2}{c}{+0.0156 (0.0577)} \\
+\multicolumn{5}{l}{GT vs. miRBind2-3UTR V4 [HeLa UTR-Disj., G=7]} & \multicolumn{2}{c}{+0.0098 (0.2521)} & \multicolumn{2}{c}{+0.0280 (0.0092)} & \multicolumn{2}{c}{+0.0173 (0.0319)} \\
+\multicolumn{5}{l}{GT vs. miRBind2-3UTR V4 [HeLa TS-Aligned, G=7]} & \multicolumn{2}{c}{+0.0065 (0.4000)} & \multicolumn{2}{c}{+0.0273 (0.0080)} & \multicolumn{2}{c}{+0.0089 (0.2096)} \\
+\multicolumn{5}{l}{GT vs. TS 7/8 Wt. C++ [HeLa Matched TS-Al., G=7]} & \multicolumn{2}{c}{+0.0071 (0.4328)} & \multicolumn{2}{c}{+0.0119 (0.6492)} & \multicolumn{2}{c}{+0.0086 (0.1142)} \\
+\multicolumn{5}{l}{GT vs. scanMiR Centered [HeLa Full, G=7]} & \multicolumn{2}{c}{+0.0708 (0.0243)} & \multicolumn{2}{c}{+0.0343 (0.1648)} & \multicolumn{2}{c}{+1.1778 (0.0054)} \\
+\multicolumn{5}{l}{GT vs. scanMiR Centered [HeLa UTR-Disj., G=7]} & \multicolumn{2}{c}{+0.0745 (0.0154)} & \multicolumn{2}{c}{+0.0386 (0.1166)} & \multicolumn{2}{c}{+1.3143 (0.0065)} \\
+\multicolumn{5}{l}{GT vs. miRBind2-3UTR V4 [HEK293FT All-12, G=12]} & \multicolumn{2}{c}{+0.0153 (0.1216)} & \multicolumn{2}{c}{+0.0323 (0.2141)} & \multicolumn{2}{c}{+0.0320 (0.0733)} \\
+\multicolumn{5}{l}{GT vs. miRBind2-3UTR V4 [HEK293FT 10 Seed-Disj., G=10]} & \multicolumn{2}{c}{+0.0211 (0.1393)} & \multicolumn{2}{c}{+0.0470 (0.2238)} & \multicolumn{2}{c}{+0.0153 (0.1781)} \\
+\multicolumn{5}{l}{GT vs. miRBind2-3UTR V4 [HEK293FT 4-Axis Disj., G=10]} & \multicolumn{2}{c}{+0.0213 (0.2740)} & \multicolumn{2}{c}{+0.0386 (0.3315)} & \multicolumn{2}{c}{+0.0142 (0.1598)} \\
+\multicolumn{5}{l}{GT vs. TS 7/8 Wt. C++ [HEK293FT 10 Seed-Disj., G=10]} & \multicolumn{2}{c}{-0.0005 (0.9666)} & \multicolumn{2}{c}{-0.0242 (0.5201)} & \multicolumn{2}{c}{+0.0029 (0.6825)} \\
+\multicolumn{5}{l}{GT vs. TS 7/8 Wt. C++ [HEK293FT 4-Axis Disj., G=10]} & \multicolumn{2}{c}{-0.0039 (0.7929)} & \multicolumn{2}{c}{-0.0306 (0.3440)} & \multicolumn{2}{c}{-0.0006 (0.9543)} \\
+\multicolumn{5}{l}{GT vs. scanMiR Centered [HEK293FT 10 Seed-Disj., G=10]} & \multicolumn{2}{c}{+0.0381 (0.0183)} & \multicolumn{2}{c}{-0.0361 (0.2275)} & \multicolumn{2}{c}{+0.5874 (0.0088)} \\
+\multicolumn{5}{l}{GT vs. scanMiR Centered [HEK293FT 4-Axis Disj., G=10]} & \multicolumn{2}{c}{+0.0287 (0.1149)} & \multicolumn{2}{c}{-0.0468 (0.0607)} & \multicolumn{2}{c}{+0.6123 (0.0090)} \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip\raggedright\footnotesize *Per-miRNA TS7/8 Wt.\ C++ columns evaluate $N_{\text{TS}}$ aligned transcripts; matched Webb-6 WCR tests compare both models strictly on aligned pairs (statistical parity on both HeLa and HEK293FT). Against \texttt{miRBind2-3UTR V4}, \texttt{GeoTarget-RNA-3UTR} achieves statistical parity in Pearson $r$ at $G=7$ ($p_{\text{WCR}}=0.5872$ Full / $0.2521$ Disjoint; effective cluster count $G^*\approx 2.04$ under heteroskedastic miRNA margins) and on HEK293FT, with significant gains restricted to HeLa Spearman $\rho$ ($p_{\text{WCR}}\le 0.0110$, treating global ranks as fixed) and UTR-Disjoint $R^2$ ($p_{\text{WCR}}=0.0319$). On HEK293FT 10 Seed-Disjoint and 4-Axis Disjoint, panel-centered \texttt{scanMiR} exceeds \texttt{GeoTarget-RNA-3UTR} in Spearman $\rho$ ($\Delta\rho=-0.0361$ / $-0.0468$, non-significant $p_{\text{WCR}}$).
+\end{table*}

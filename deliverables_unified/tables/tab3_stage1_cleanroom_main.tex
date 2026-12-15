@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\caption{Strict 2D block-disjoint clean-room Stage~1 benchmark (\texttt{unified\_cleanroom} on \texttt{v26}; 0\% miRNA, 0\% seed, and 0\% gene-cluster train/val overlap) on \texttt{Manakov2022\_leftout} and \texttt{Klimentova2022\_test}. Full \texttt{miRBench v7} (2.17M-row) 4-dataset scaling results appear in Table~\ref{tab:mirbench_4set}.}
+\label{tab:stage1_cleanroom}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Model / Baseline} & \textbf{Man.\ APS} & \textbf{Man.\ AUC} & \textbf{Disj.\ APS} & \textbf{Bayes Brier} & \textbf{Raw ECE} & \textbf{Bayes ECE} & \textbf{Klim.\ APS} \\
+\midrule
+\textbf{GeoTarget-RNA-NoGraph (5-Seed LUPI)} & \textbf{0.8711} & \textbf{0.8332} & \textbf{0.8688} & \textbf{0.1560} & 0.0962 & \textbf{0.0190} & 0.8480 \\
+GeoTarget-RNA-NoGraph (Seed 42 LUPI) & 0.8701 & 0.8321 & 0.8677 & 0.1570 & 0.1011 & 0.0249 & 0.8483 \\
+GeoTarget-RNA-NoGraph (FixedLUPI S42) & 0.8700 & 0.8321 & 0.8678 & 0.1568 & 0.0935 & 0.0207 & 0.8469 \\
+GeoTarget-RNA-NoGraph (5-Seed Native) & 0.8705 & 0.8326 & 0.8682 & 0.1563 & 0.0974 & 0.0185 & 0.8444 \\
+GeoTarget-RNA-NoGraph (Seed 42 Native) & 0.8679 & 0.8308 & 0.8656 & 0.1584 & 0.1023 & 0.0243 & 0.8439 \\
+FixedTeacher30D (Corrected Slicing) & 0.8689 & 0.8313 & 0.8666 & 0.1573 & 0.0985 & 0.0224 & 0.8449 \\
+NoPhysics (Dual-2D + Graph) & 0.8698 & 0.8316 & 0.8675 & 0.1565 & 0.0941 & 0.0186 & 0.8473 \\
+DuplexOnly (Pure Dual-2D) & 0.8689 & 0.8301 & 0.8668 & 0.1574 & 0.0958 & 0.0228 & 0.8473 \\
+\midrule
+miRBind2 (Official v5 SOTA CNN) & 0.8745 & 0.8376 & 0.8724 & 0.1545 & 0.0271 & 0.0271 & 0.8823 \\
+miRBenchCNN & 0.8603 & 0.8214 & 0.8579 & 0.1645 & 0.0344 & 0.0344 & 0.8730 \\
+Physics6D (Thermodynamic MLP) & 0.8342 & 0.7898 & 0.8312 & 0.1768 & 0.1156 & 0.0256 & 0.8330 \\
+ViennaRNA RNAduplex & 0.7519 & 0.7371 & 0.7487 & 0.2073 & 0.1253 & 0.0373 & 0.7557 \\
+CanonicalSeed Hierarchy & 0.7188 & 0.7198 & 0.7146 & 0.1860 & 0.1289 & 0.0305 & 0.6889 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

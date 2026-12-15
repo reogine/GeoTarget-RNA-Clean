@@ -1,0 +1,28 @@
+{
+  "source_gz_sha256": "839b41122b8f7e9a5bef417c14fa8dda644c9af0767b63d4578acfdfbbd730ee",
+  "n_raw_total": 2495535,
+  "raw_pi": 0.4980711550829782,
+  "n_klim_exact_pairs_excluded_from_pool": 57,
+  "n_train": 2173137,
+  "n_train_pos": 1083336,
+  "pi_train": 0.49851251899903226,
+  "n_val_disjoint": 3282,
+  "n_val_disjoint_pos": 1670,
+  "pi_val_disjoint": 0.5088360755636807,
+  "n_dropped_cross_2d": 319059,
+  "n_needed_for_vienna": 2176419,
+  "manakov_leftout_mirna_overlap": 0,
+  "klimentova_exact_pair_overlap_after_filter": 0,
+  "klimentova_seen_mirnas_in_train": 107,
+  "klimentova_total_unique_mirnas": 113,
+  "train_val_seed_overlap": 0,
+  "train_val_cluster_overlap": 0,
+  "train_val_target_overlap": 0,
+  "train_val_mirna_overlap": 0,
+  "manakov_test_audit": {
+    "n_manakov_test": 324171,
+    "cluster_overlap_vs_train": 1990,
+    "exact_pair_overlap_vs_train": 0
+  },
+  "elapsed_sec": 38.16
+}

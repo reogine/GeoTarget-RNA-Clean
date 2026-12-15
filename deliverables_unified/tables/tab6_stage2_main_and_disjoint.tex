@@ -1,0 +1,53 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Stage~2 full-length 3' UTR mRNA repression on blind \texttt{McGeary2019} HeLa RNA-seq profiles across full, TargetScan-aligned, strictly RefSeq+3'UTR-disjoint (removing 39.10\% \texttt{Agarwal2015}-overlapping rows), and full-UTR 3-way seed strata (\texttt{Canonical 7mer/8mer}, \texttt{Marginal 6mer/Offset-6mer}, and \texttt{Strict Seedless Non-Canonical} excluding all 6mer/offset-6mer/6mer-A1 sites), alongside verified Bioconductor \texttt{scanMiR 1.12.0} \citep{soutschek2022scanmir} (3' UTR-only scope, native base-2 $\log_2$ repression; both raw and cross-transfection panel-centered outputs reported).}
+\label{tab:stage2_main}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Evaluation Cohort} & \textbf{Model / Pooling Strategy} & \textbf{Pearson $r$} & \textbf{Spearman $\rho$} & \textbf{$R^2$} & \textbf{Repr.\ AUROC} & \textbf{Repr.\ AP} \\
+\midrule
+Full McGeary2019 & \textbf{GeoTarget-RNA-3UTR (3kb cap, 3S)} & \textbf{0.3163} & \textbf{0.2255} & \textbf{0.0886} & \textbf{0.6220} & \textbf{---} \\
+ & \textbf{GeoTarget-RNA-3UTR (2kb cap, 3S)} & \textbf{0.3110} & \textbf{0.2222} & \textbf{0.0852} & \textbf{0.6190} & \textbf{0.4797} \\
+ & GeoTarget-RNA-3UTR (Seed 42) & 0.3105 & 0.2256 & 0.0709 & 0.6199 & 0.4813 \\
+ & miRBind2-3UTR V4 (3kb cap) & 0.3066 & 0.1977 & 0.0696 & 0.6055 & 0.4733 \\
+ & scanMiR (Panel-Centered log2) & 0.2402 & 0.1879 & -1.0927 & 0.5883 & 0.4464 \\
+ & scanMiR (Raw log2) & 0.1956 & 0.1331 & -6.5895 & 0.5833 & 0.4170 \\
+ & CanonicalSeed Weighted Count & 0.2601 & 0.1924 & --- & 0.5915 & 0.4204 \\
+ & 0-Shot GeoTarget-NoGraph (MaxSite) & 0.2236 & 0.1520 & --- & 0.5950 & 0.4408 \\
+ & 0-Shot GeoTarget-NoGraph (AllWin) & 0.1014 & 0.0647 & --- & 0.5544 & 0.3973 \\
+\midrule
+TargetScan-Aligned & \textbf{GeoTarget-RNA-3UTR (2kb cap, 3S)} & \textbf{0.3075} & \textbf{0.2192} & \textbf{0.0855} & \textbf{0.6179} & \textbf{0.4787} \\
+ & miRBind2-3UTR V4 & 0.3011 & 0.1920 & 0.0767 & 0.6032 & 0.4698 \\
+ & TargetScan 7/8 Weighted Context++ & 0.3005 & 0.2073 & 0.0769 & 0.5857 & 0.4329 \\
+ & TargetScan 7/8 Unweighted Context++ & 0.2931 & 0.2003 & 0.0573 & 0.5851 & 0.4284 \\
+ & scanMiR (Panel-Centered log2) & 0.2381 & 0.1852 & -0.99851 & 0.5868 & 0.4459 \\
+\midrule
+Strictly UTR-Disjoint & \textbf{GeoTarget-RNA-3UTR (3kb cap, 3S)} & \textbf{0.3012} & \textbf{0.2188} & \textbf{0.0736} & \textbf{0.6173} & \textbf{---} \\
+ & \textbf{GeoTarget-RNA-3UTR (2kb cap, 3S)} & \textbf{0.2980} & \textbf{0.2159} & \textbf{0.0714} & \textbf{0.6145} & \textbf{0.4748} \\
+ & miRBind2-3UTR V4 & 0.2882 & 0.1879 & 0.0541 & 0.6000 & 0.4689 \\
+ & TargetScan 7/8 Weighted Context++* & 0.2878 & 0.2042 & 0.0673 & 0.5876 & 0.4378 \\
+ & scanMiR (Panel-Centered log2) & 0.2235 & 0.1773 & -1.2429 & 0.5821 & 0.4403 \\
+ & scanMiR (Raw log2) & 0.1881 & 0.1326 & -7.6677 & 0.5816 & 0.4160 \\
+\midrule
+Canonical 7mer/8mer & TargetScan 7/8 Weighted Context++* & 0.3529 & 0.3529 & 0.1187 & 0.6714 & 0.6774 \\
+ & miRBind2-3UTR V4 & 0.3450 & 0.3147 & 0.0646 & 0.6503 & 0.6360 \\
+ & \textbf{GeoTarget-RNA-3UTR (2kb cap, 3S)} & \textbf{0.3379} & \textbf{0.3184} & \textbf{0.0855} & \textbf{0.6528} & \textbf{0.6322} \\
+ & scanMiR (Panel-Centered log2) & 0.2356 & 0.2331 & -1.5447 & 0.6062 & 0.5895 \\
+\midrule
+Marginal 6mer/Offset & \textbf{GeoTarget-RNA-3UTR (2kb cap, 3S)} & \textbf{0.1932} & \textbf{0.1731} & \textbf{0.0301} & \textbf{0.5923} & \textbf{0.4126} \\
+ & miRBind2-3UTR V4 & 0.1471 & 0.1162 & 0.0029 & 0.5648 & 0.3915 \\
+ & scanMiR (Panel-Centered log2) & 0.1009 & 0.1114 & -1.1527 & 0.5392 & 0.3607 \\
+ & TargetScan 7/8 Weighted Context++* & 0.0339 & 0.0265 & -0.0110 & 0.5031 & 0.3175 \\
+\midrule
+Strict Seedless Non-Can. & \textbf{GeoTarget-RNA-3UTR (2kb cap, 3S)} & \textbf{0.0702} & \textbf{0.0894} & \textbf{-0.0037} & \textbf{0.5332} & \textbf{0.2908} \\
+ & scanMiR (Panel-Centered log2) & 0.0615 & 0.0673 & -0.8522 & 0.5080 & 0.2794 \\
+ & miRBind2-3UTR V4 & 0.0545 & 0.0707 & -0.0043 & 0.5131 & 0.2817 \\
+ & TargetScan 7/8 Weighted Context++* & 0.0376 & 0.0021 & -0.0377 & 0.5041 & 0.2772 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip\raggedright\footnotesize *TargetScan 7/8 Weighted Context++ evaluates only aligned transcripts ($N=40{,}029$ full, $24{,}248$ disjoint, $7{,}517$ canonical, $13{,}430$ marginal, $19{,}082$ strict seedless); neural models and \texttt{scanMiR} score 100\% of pairs. \texttt{scanMiR 1.12.0} is evaluated strictly on 3' UTRs (no ORF features) on endogenous-miRNA-bearing HeLa profiles via \texttt{.aggregate\_miRNA} ($\log_2(1+e^{b}N_{\text{bg}})-\log_2(1+e^{b}N)$, default $b=0.5735 \Rightarrow e^b=1.7745$, $3.09\times$ linear $b$): its uncalibrated $R^2$ is negative due to fixed amplitude over-dispersion whereas scale-invariant Pearson $r^2$ is 0.0577 (Full) and 0.0500 (UTR-Disjoint).
+\end{table*}

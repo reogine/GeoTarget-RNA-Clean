@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Mechanistic dissection of \textbf{GeoTarget-RNA v5}: inference-time leave-one-branch-out zeroing vs.\ retrained-from-scratch structural pruning (\texttt{Tier 2}) and multi-seed ensembles, showing \texttt{v5}'s \texttt{NT-2.5B} graph branch is redundant (\textbf{GeoTarget-RNA-NoGraph}).}
+\label{tab:branch_ablations}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrcccccc}
+\toprule
+\textbf{Ablation / Multi-Seed Regime} & \textbf{Params} & \textbf{Man.\ Full APS} & \textbf{Man.\ Disj.\ APS} & \textbf{Non-Can.\ APS} & \textbf{Bayes Brier} & \textbf{Klim.\ APS} & \textbf{Klim.\ AUC} \\
+\midrule
+Inference Zeroing: No NT-2.5B Graph & 2,432,053 & 0.8704 & --- & --- & 0.1563 & 0.8540 & 0.8119 \\
+Inference Zeroing: No 6D Physics & 2,432,053 & 0.8686 & --- & --- & 0.1602 & 0.8517 & 0.8080 \\
+Inference Zeroing: No 2D Duplex & 2,432,053 & 0.7741 & --- & --- & 0.2250 & 0.7784 & 0.7370 \\
+\midrule
+\textbf{Retrained (S42): GeoTarget-RNA-NoGraph (LUPI 6D)} & \textbf{2,134,197} & \textbf{0.8713} & \textbf{0.8690} & \textbf{0.6386} & \textbf{0.1562} & 0.8507 & 0.8080 \\
+Retrained (S42): GeoTarget-RNA-NoGraph (Native 6D) & 2,134,197 & 0.8700 & 0.8676 & 0.6354 & 0.1564 & 0.8506 & 0.8026 \\
+Retrained (S42): Pure 2D DuplexOnly & 2,017,205 & 0.8692 & 0.8669 & 0.6327 & 0.1573 & 0.8558 & 0.8135 \\
+Retrained (S42): No 6D Physics (Duplex + Graph) & 2,249,013 & 0.8685 & 0.8663 & 0.6311 & 0.1576 & 0.8521 & 0.8058 \\
+\midrule
+Multi-Seed Ens.: Full v5 LUPI 6D (3 Seeds) & 2,432,053 & 0.8710 & 0.8688 & 0.6339 & 0.1565 & 0.8585 & 0.8191 \\
+\textbf{Multi-Seed Ens.: GeoTarget-RNA-NoGraph LUPI 6D (5 Seeds)} & \textbf{2,134,197} & \textbf{0.8714} & \textbf{0.8690} & \textbf{0.6347} & \textbf{0.1560} & 0.8520 & 0.8089 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Multi-generational architectural progression of \textbf{GeoTarget-RNA} (\texttt{v1} $\to$ \texttt{v5}) trained on the curated \texttt{v26} corpus alongside Phase~I diagnostic pilots, evaluated on unseen-miRNA \texttt{AGO2\_eCLIP\_Manakov2022\_leftout} and cross-laboratory \texttt{AGO2\_eCLIP\_Klimentova2022\_test}. Full-feature \texttt{DeepExoMir v19} and \texttt{DeepExoMir-Lite} appear on complete 1:1 balanced \texttt{miRBench v5} in Table~\ref{tab:mirbench_4set}B.}
+\label{tab:evolution_v1_v5}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Generation / Pilot} & \textbf{Core Inductive Bias \& Representation} & \textbf{Params} & \textbf{Man.\ APS} & \textbf{Man.\ AUC} & \textbf{Raw ECE} & \textbf{Bayes ECE} & \textbf{Klim.\ APS} & \textbf{Klim.\ AUC} \\
+\midrule
+RiNALMo LoRA + GATv2 (Pilot) & Fine-tuned 1D RNA-LM + 2D Graph + 5D Phys & --- & --- & --- & --- & --- & 0.6961 & 0.6863 \\
+1D PCA-64D GNN Probe (Pilot) & NT-2.5B 64D PCA + Target Graph & --- & --- & --- & --- & --- & 0.7811 & 0.7327 \\
+\midrule
+GeoTarget-RNA v1 (Native 6D) & NT-2.5B 50-nt Target Graph + 6D Physics & 265,537 & 0.8351 & 0.7920 & 0.1177 & 0.0208 & 0.8305 & 0.7736 \\
+GeoTarget-RNA v2 (Native 6D) & + 18-ch Cartesian 50x26 Duplex CNN & 1,775,773 & 0.8608 & 0.8235 & 0.1182 & 0.0471 & 0.8572 & 0.8202 \\
+GeoTarget-RNA v2 (LUPI 6D) & + Cartesian 50x26 Duplex + LUPI & 1,775,773 & 0.8642 & 0.8259 & 0.1076 & 0.0350 & 0.8610 & 0.8268 \\
+GeoTarget-RNA v3 (LUPI 6D) & + 1-nt Stem-Openness Lock \& Disjoint Val & 1,525,325 & 0.8662 & 0.8277 & 0.1057 & 0.0344 & 0.8491 & 0.8050 \\
+GeoTarget-RNA v4 (Native 6D) & + 21-ch Skewed Locus $k=i+j$ \& EMA & 2,056,669 & 0.8697 & 0.8325 & 0.1050 & 0.0235 & 0.8529 & 0.8106 \\
+GeoTarget-RNA v5 (Native 6D) & 22-ch Skewed + 19-ch Cart. + Graph + 6D FiLM & 2,432,053 & 0.8686 & 0.8312 & 0.1012 & 0.0231 & 0.8481 & 0.8026 \\
+GeoTarget-RNA v5 (Teacher 30D) & Dual-Geometry + Graph + 30D Biophysics & 2,432,053 & 0.8702 & 0.8329 & 0.0965 & 0.0200 & 0.8503 & 0.8046 \\
+\textbf{GeoTarget-RNA v5 (LUPI 6D)} & Dual-Geometry + Graph + $30\text{D}\to 6\text{D}$ LUPI & 2,432,053 & \textbf{0.8706} & \textbf{0.8327} & 0.0991 & \textbf{0.0240} & 0.8537 & 0.8109 \\
+\textbf{GeoTarget-RNA Uniform 1/6 Ens.} & Unweighted Mean (v2/v4/v5 Students) & --- & \textbf{0.8707} & \textbf{0.8329} & 0.1061 & \textbf{0.0254} & 0.8582 & 0.8192 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

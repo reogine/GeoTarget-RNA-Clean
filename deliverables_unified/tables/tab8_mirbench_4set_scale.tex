@@ -1,0 +1,46 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.9pt}
+\caption{Complete balanced \texttt{miRBench} scaling and cross-version comparison (trained on 2,173,137 strictly 2D block-disjoint \texttt{miRBench v7} \texttt{Manakov2022\_train} pairs; 0 exact overlap with all 4 \texttt{v7} test sets): (A) APS across all four complete balanced \texttt{miRBench v7} test sets plus cluster-disjoint \texttt{Manakov2022\_test}, \texttt{Leftout} and \texttt{Klimentova} ECE, active parameters, and 1-thread CPU latency (showing both official \texttt{v5}-trained and exact \texttt{v7}-retrained 147K \texttt{miRBind2} side-by-side plus native Zenodo 20612339 baselines); (B) APS and AUROC on complete 1:1 balanced \texttt{miRBench v5} (Zenodo 14501607; zero inner-join truncation) alongside full-feature \texttt{DeepExoMir} models.}
+\label{tab:mirbench_4set}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+\multicolumn{10}{l}{\textbf{Panel A: Complete Balanced \texttt{miRBench v7} 4-Dataset APS, Calibration (ECE), Active Parameters, and 1-Thread CPU Latency}} \\
+\textbf{Model} & \textbf{Man.\ Left.} & \textbf{Klim.\ Test} & \textbf{Man.\ Test} & \textbf{Man.\ Disj.} & \textbf{Hejret Test} & \textbf{Left.\ ECE} & \textbf{Klim.\ ECE} & \textbf{Params} & \textbf{CPU ms} \\
+\midrule
+\textbf{MB-NoGraph LUPI (4-Seed Ens.)} & \textbf{0.8796} & \textbf{0.8888} & \textbf{0.8812} & \textbf{0.8787} & \textbf{0.8818} & \textbf{0.0175} & \textbf{0.0322} & --- & --- \\
+\textbf{MB-NoGraph LUPI (Seed 42)} & \textbf{0.8781} & \textbf{0.8819} & \textbf{0.8800} & \textbf{0.8775} & \textbf{0.8810} & \textbf{0.0186} & \textbf{0.0321} & 2,134,197 & 29.60 \\
+MB-NoGraph Native (Seed 42) & 0.8789 & 0.8569 & 0.8783 & 0.8759 & 0.8809 & 0.0102 & --- & 2,134,197 & 29.60 \\
+\textbf{MB-DuplexOnly (Seed 42)} & \textbf{0.8776} & \textbf{0.8880} & \textbf{0.8788} & \textbf{0.8763} & \textbf{0.8800} & \textbf{0.0161} & \textbf{0.0313} & 2,017,205 & 23.54 \\
+v26-NoGraph LUPI (5-Seed Ens.) & 0.8711 & 0.8480 & 0.8622 & 0.8595 & 0.8633 & 0.0190 & 0.0410 & 10,670,985 & 106.91 \\
+\midrule
+miRBind2 (Official v5, 147K) & 0.8745 & 0.8823 & 0.8746 & 0.8720 & 0.8825 & 0.0271 & 0.0345 & 147,249 & 2.84 \\
+miRBind2 (v7-Retrained, 147K) & 0.8714 & 0.8883 & 0.8770 & 0.8745 & 0.8803 & 0.0229 & 0.0173 & 147,249 & 2.84 \\
+miRBenchCNN & 0.8603 & 0.8730 & 0.8699 & 0.8672 & 0.8694 & 0.0344 & 0.0391 & --- & --- \\
+TargetScanCNN (McGeary2019) & 0.8066 & 0.7873 & 0.8004 & 0.7981 & 0.7423 & 0.2522 & 0.2247 & --- & --- \\
+InteractionAwareModel (Yang2024) & 0.6435 & 0.7020 & 0.7117 & 0.7091 & 0.7412 & 0.3204 & 0.2653 & --- & --- \\
+TargetNet (Min2021) & 0.5959 & 0.5465 & 0.5762 & 0.5726 & 0.5533 & 0.1580 & 0.1396 & --- & --- \\
+\midrule
+\multicolumn{10}{l}{\textbf{Panel B: Complete 1:1 Balanced \texttt{miRBench v5} (Zero Inner-Join Truncation) vs.\ Full-Feature \texttt{DeepExoMir} \& Baselines}} \\
+\multicolumn{4}{l}{\textbf{Model (Backbone / Training Split)}} & \multicolumn{2}{c}{\textbf{Klimentova v5 ($N=954$)}} & \multicolumn{2}{c}{\textbf{Hejret v5 ($N=965$)}} & \multicolumn{2}{c}{\textbf{Manakov Test v5 ($N=327,129$)}} \\
+\multicolumn{4}{l}{} & \textbf{APS} & \textbf{AUROC} & \textbf{APS} & \textbf{AUROC} & \textbf{APS} & \textbf{AUROC} \\
+\midrule
+\multicolumn{4}{l}{\textbf{MB-NoGraph LUPI (4-Seed Ens., v7 train)}} & \textbf{0.8452} & \textbf{0.8309} & \textbf{0.8589} & \textbf{0.8483} & \textbf{0.8470} & \textbf{0.8216} \\
+\multicolumn{4}{l}{\textbf{MB-NoGraph LUPI (Seed 42, v7 train)}} & \textbf{0.8396} & \textbf{0.8254} & \textbf{0.8610} & \textbf{0.8499} & \textbf{0.8460} & \textbf{0.8202} \\
+\multicolumn{4}{l}{MB-DuplexOnly (Seed 42, v7 train)} & 0.8446 & 0.8309 & 0.8547 & 0.8447 & 0.8452 & 0.8189 \\
+\multicolumn{4}{l}{miRBind2 (Official v5, 147K)} & 0.8629 & 0.8346 & 0.8550 & 0.8422 & 0.8508 & 0.8201 \\
+\multicolumn{4}{l}{miRBind2 (v7-Retrained, 147K)} & 0.8535 & 0.8319 & 0.8496 & 0.8419 & 0.8427 & 0.8171 \\
+\multicolumn{4}{l}{miRBenchCNN (v5)} & 0.8277 & 0.8085 & 0.8432 & 0.8335 & 0.8343 & 0.8069 \\
+\multicolumn{4}{l}{DeepExoMir-Lite (650M RiNALMo, v5 pooled*)} & 0.8707 & 0.8484 & 0.8660 & 0.8556 & 0.8526 & 0.8301 \\
+\multicolumn{4}{l}{DeepExoMir v19 (Full RiNALMo+Struct., v5*)} & 0.8679 & 0.8449 & 0.8484 & 0.8365 & 0.8482 & 0.8201 \\
+\multicolumn{4}{l}{DeepExoMir (No RNA-LM Ablation, v5*)} & 0.8430 & 0.8155 & 0.8139 & 0.8039 & 0.8225 & 0.7958 \\
+\multicolumn{4}{l}{TargetScanCNN (McGeary2019)} & 0.7447 & 0.7138 & 0.7110 & 0.6687 & 0.7735 & 0.7222 \\
+\multicolumn{4}{l}{InteractionAwareModel (Yang2024)} & 0.6640 & 0.6388 & 0.7414 & 0.7510 & 0.6920 & 0.6713 \\
+\multicolumn{4}{l}{TargetNet (Min2021)} & 0.5330 & 0.5128 & 0.5750 & 0.5754 & 0.5723 & 0.5560 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip\raggedright\footnotesize *Panel~B evaluates complete 1:1 balanced \texttt{miRBench v5} ($\pi=0.500/0.513/0.515$); overlap vs.\ our 2.17M \texttt{v7} train split is 7 exact / 210 target sequences on \texttt{Klimentova}, 0 / 0 on \texttt{Hejret}, and 0 / 6 on \texttt{Manakov\_test}. \texttt{DeepExoMir} trains on pooled \texttt{v5} (\texttt{Manakov}+\texttt{Hejret}+\texttt{Klimentova}) with 650M \texttt{RiNALMo} and \texttt{PhyloP}. Comparing Panels~A and~B exposes a symmetric \texttt{v5}/\texttt{v7} negative-generation mirror shift: \texttt{v5}-trained models gain $+0.008$--$0.015$ on \texttt{v5} negatives while \texttt{v7}-trained models gain $+0.006$--$0.015$ on \texttt{v7} negatives.
+\end{table*}

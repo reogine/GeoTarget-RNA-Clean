@@ -1,0 +1,91 @@
+{
+  "pilot_3d_vs_2d": {
+    "rhofold_3d_peak_val_aps": 0.5017,
+    "rhofold_3d_ep5_val_aps": 0.4958,
+    "viennarna_2d_peak_val_aps": 0.5674,
+    "viennarna_2d_ep5_val_aps": 0.5572
+  },
+  "v4_recomputed": {
+    "Manakov2022_leftout": {
+      "native_6d": {
+        "aps": 0.8696753038615378,
+        "auroc": 0.8324616484529369,
+        "raw_brier": 0.17143777049189254,
+        "raw_ece": 0.1050442787938892,
+        "raw_ece_pct": 10.504427879388919,
+        "bayes_brier": 0.15692961180079146,
+        "bayes_ece": 0.02352384951481455,
+        "bayes_ece_pct": 2.352384951481455
+      },
+      "lupi_6d": {
+        "aps": 0.8694178456182812,
+        "auroc": 0.8316798309668114,
+        "raw_brier": 0.17207608925789886,
+        "raw_ece": 0.10600931140264173,
+        "raw_ece_pct": 10.600931140264173,
+        "bayes_brier": 0.15755671901289503,
+        "bayes_ece": 0.022543341559829642,
+        "bayes_ece_pct": 2.2543341559829644
+      },
+      "teacher_30d": {
+        "aps": 0.8675658551464378,
+        "auroc": 0.8296602414728861,
+        "raw_brier": 0.17306658600064115,
+        "raw_ece": 0.10542877154801697,
+        "raw_ece_pct": 10.542877154801698,
+        "bayes_brier": 0.15875609440703456,
+        "bayes_ece": 0.02590069668132044,
+        "bayes_ece_pct": 2.5900696681320436
+      }
+    },
+    "Klimentova2022_test": {
+      "native_6d": {
+        "aps": 0.8528673906780138,
+        "auroc": 0.8105999674766733,
+        "raw_brier": 0.1878729222555994,
+        "raw_ece": 0.12443995135260329,
+        "raw_ece_pct": 12.443995135260328,
+        "bayes_brier": 0.17026765803750007,
+        "bayes_ece": 0.038733348448310355,
+        "bayes_ece_pct": 3.8733348448310356
+      },
+      "lupi_6d": {
+        "aps": 0.8536860863837925,
+        "auroc": 0.8114701862180207,
+        "raw_brier": 0.18809097362097674,
+        "raw_ece": 0.12452104294075153,
+        "raw_ece_pct": 12.452104294075154,
+        "bayes_brier": 0.17056922007058178,
+        "bayes_ece": 0.03580828959402292,
+        "bayes_ece_pct": 3.580828959402292
+      },
+      "teacher_30d": {
+        "aps": 0.8524378971808635,
+        "auroc": 0.8104417458873374,
+        "raw_brier": 0.18966429591531256,
+        "raw_ece": 0.12544320228527178,
+        "raw_ece_pct": 12.544320228527178,
+        "bayes_brier": 0.17205378111121566,
+        "bayes_ece": 0.04580202876072612,
+        "bayes_ece_pct": 4.580202876072613
+      }
+    }
+  },
+  "verified_active_params": {
+    "v2_active_inference": 1775773,
+    "v3_active_inference": 1525325,
+    "v4_active_inference": 2056669,
+    "stage2_3utr_trainable": 454781
+  },
+  "stage2_utr_overlap_audit": {
+    "n_total_mcgeary": 54920,
+    "n_strictly_utr_disjoint": 33446,
+    "n_utr_or_refseq_overlapping": 21474,
+    "pct_utr_or_refseq_overlapping": 39.10050983248361,
+    "n_ts_aligned_utr_disjoint": 24248
+  },
+  "v26_calibration": {
+    "pi_train": 0.6384027427728602,
+    "bayes_log_shift": 0.5684382990624546
+  }
+}

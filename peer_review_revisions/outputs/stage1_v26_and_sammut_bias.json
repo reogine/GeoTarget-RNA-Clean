@@ -1,0 +1,68 @@
+{
+  "v26_accounting": {
+    "total_rows": 573656,
+    "orig_train_rows": 509849,
+    "orig_val_rows": 56650,
+    "orig_quarantined_leftout_rows": 7157,
+    "sum_orig_splits": 573656,
+    "cleanroom_train_rows": 455544,
+    "cleanroom_val_disjoint_rows": 4530,
+    "cleanroom_quarantined_leftout_rows": 7157,
+    "cleanroom_dropped_cross_2d_rows": 106425,
+    "source_composition": {
+      "AGO2_CLASH_Hejret2023::train": {
+        "neg_0": 972,
+        "pos_1": 1525,
+        "total": 2497
+      },
+      "AGO2_eCLIP_Manakov2022::leftout": {
+        "neg_0": 2800,
+        "pos_1": 4357,
+        "total": 7157
+      },
+      "AGO2_eCLIP_Manakov2022::train": {
+        "neg_0": 203881,
+        "pos_1": 360121,
+        "total": 564002
+      }
+    }
+  },
+  "sammut_mirna_only_decision_tree": {
+    "v26_original_split": {
+      "n_train": 509849,
+      "pi_train": 0.6384027427728602,
+      "n_val": 56650,
+      "pi_val": 0.6382524271844661,
+      "val_aps": 0.6389395451264628,
+      "val_auroc": 0.5027173859903344,
+      "manakov_leftout_aps": 0.5,
+      "manakov_leftout_auroc": 0.5,
+      "klimentova_test_aps": 0.5000000000000001,
+      "klimentova_test_auroc": 0.5
+    },
+    "unified_cleanroom_2d_disjoint": {
+      "n_train": 455544,
+      "pi_train": 0.6384125353423599,
+      "n_val": 4530,
+      "pi_val": 0.6538631346578366,
+      "val_aps": 0.6469340285962398,
+      "val_auroc": 0.4939608122958839,
+      "manakov_leftout_aps": 0.5,
+      "manakov_leftout_auroc": 0.5,
+      "klimentova_test_aps": 0.5000000000000001,
+      "klimentova_test_auroc": 0.49999999999999994
+    },
+    "mirbench_v7_manakov_2d_disjoint": {
+      "n_train": 2173137,
+      "pi_train": 0.49851251899903226,
+      "n_val": 3282,
+      "pi_val": 0.5088360755636807,
+      "val_aps": 0.5150222776100019,
+      "val_auroc": 0.5085723094753422,
+      "manakov_leftout_aps": 0.5,
+      "manakov_leftout_auroc": 0.5,
+      "klimentova_test_aps": 0.5000000000000001,
+      "klimentova_test_auroc": 0.49999999999999994
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "split_protocol": "2D_block_disjoint_seed_x_gene_cluster",
+  "seed": 42,
+  "n_train": 455544,
+  "n_train_pos": 290825,
+  "n_val_disjoint": 4530,
+  "n_val_disjoint_pos": 2962,
+  "n_dropped_cross": 106425,
+  "n_leftout_quarantined": 7157,
+  "pi_train": 0.6384125353423599,
+  "pi_val_disjoint": 0.6538631346578366,
+  "train_indices_path": "unified_cleanroom/data/artifacts/stage1_train_indices.npy",
+  "val_indices_path": "unified_cleanroom/data/artifacts/stage1_val_indices.npy",
+  "leftout_indices_path": "unified_cleanroom/data/artifacts/stage1_leftout_indices.npy",
+  "train_mirnas_path": "unified_cleanroom/data/artifacts/train_mirnas.json",
+  "train_targets_path": "unified_cleanroom/data/artifacts/train_targets.json",
+  "train_gene_clusters_path": "unified_cleanroom/data/artifacts/train_gene_clusters.json",
+  "val_disjoint_gene_clusters_path": "unified_cleanroom/data/artifacts/val_disjoint_gene_clusters.json",
+  "train_seeds_path": "unified_cleanroom/data/artifacts/train_seeds.json",
+  "val_disjoint_seeds_path": "unified_cleanroom/data/artifacts/val_disjoint_seeds.json"
+}

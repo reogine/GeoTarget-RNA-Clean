@@ -1,0 +1,9 @@
+{
+  "n_checked": 500,
+  "t_tok_mismatches": 0,
+  "m_tok_mismatches": 0,
+  "stem_mask_max_abs_diff": 0.0,
+  "physics_6_max_abs_diff": 0.0,
+  "extra_8d_fixed_max_abs_diff": 0.0,
+  "p22_core_max_abs_diff": 0.0
+}

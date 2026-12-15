@@ -1,0 +1,23 @@
+{
+  "parameters": {
+    "miRBind2_site_1ckpt": 147249,
+    "GeoTarget_DuplexOnly_1seed": 2017205,
+    "GeoTarget_NoGraph_1seed_active": 2134197,
+    "GeoTarget_NoGraph_1seed_total_with_aux": 2141907,
+    "GeoTarget_NoGraph_5seed_ensemble_active": 10670985,
+    "miRBind2_3UTR_V4_total": 206153,
+    "GeoTarget_3UTR_head_1seed": 454781,
+    "GeoTarget_3UTR_head_3seed": 1364343
+  },
+  "cpu_1thread_latency_ms_per_pair": {
+    "vienna_stem_openness_only_ms": 4.3133,
+    "vienna_stem_plus_6d_physics_ms": 10.273,
+    "duplexonly_neural_1seed_cpu_ms": 19.2313,
+    "duplexonly_total_1seed_cpu_ms": 23.5446,
+    "nograph_neural_1seed_cpu_ms": 19.327,
+    "nograph_total_1seed_cpu_ms": 29.5999,
+    "nograph_total_5seed_cpu_ms": 106.9078,
+    "mirbind2_neural_1ckpt_cpu_ms": 2.0383,
+    "mirbind2_total_1ckpt_cpu_ms": 2.8408
+  }
+}

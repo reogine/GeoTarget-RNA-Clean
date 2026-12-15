@@ -1,0 +1,611 @@
+{
+  "hek293ft_targetscan8_weighted_contextpp": {
+    "n_unique_hek_genes": 1934,
+    "n_unique_ts8_aligned_genes": 1934,
+    "pct_ts8_aligned_genes": 100.0,
+    "n_matched_mirna_families": 12,
+    "cohorts": {
+      "all_12_mirnas_ts_aligned": {
+        "n_pairs": 23208,
+        "n_nonzero_ts8_sites": 2821,
+        "TargetScan_Weighted_ContextPP": {
+          "n": 23208,
+          "pearson_r": 0.3596615355931002,
+          "pearson_r2": 0.1293564201851869,
+          "spearman_rho": 0.2268444095493529,
+          "r2": 0.1219895814293318,
+          "rmse": 0.1775751409590958,
+          "auroc": 0.5753647109847848,
+          "aps": 0.4188070736305257
+        },
+        "TargetScan_Unweighted_ContextPP": {
+          "n": 23208,
+          "pearson_r": 0.33300189674514724,
+          "pearson_r2": 0.1108902632358657,
+          "spearman_rho": 0.21776477211101938,
+          "r2": 0.09021424164022773,
+          "rmse": 0.18075982013324818,
+          "auroc": 0.5751979621702921,
+          "aps": 0.41117308735895325
+        },
+        "GeoTarget_3UTR_matched": {
+          "n": 23208,
+          "pearson_r": 0.3625290359619337,
+          "pearson_r2": 0.13142730191548901,
+          "spearman_rho": 0.23013606914590176,
+          "r2": 0.126570871734087,
+          "rmse": 0.17711125850723197,
+          "auroc": 0.6269648815929971,
+          "aps": 0.4892918353005338
+        },
+        "miRBind2_3UTR_V4_matched": {
+          "n": 23208,
+          "pearson_r": 0.347218260316289,
+          "pearson_r2": 0.12056052029707023,
+          "spearman_rho": 0.19784401832009366,
+          "r2": 0.09455383175813337,
+          "rmse": 0.18032820138915354,
+          "auroc": 0.6098800965821713,
+          "aps": 0.4798739173124163
+        }
+      },
+      "seed_disjoint_10_mirnas_ts_aligned": {
+        "n_pairs": 19340,
+        "n_nonzero_ts8_sites": 2214,
+        "TargetScan_Weighted_ContextPP": {
+          "n": 19340,
+          "pearson_r": 0.34202942281589044,
+          "pearson_r2": 0.11698412607177115,
+          "spearman_rho": 0.2176394628258627,
+          "r2": 0.1080075803254199,
+          "rmse": 0.179606491496069,
+          "auroc": 0.5716732852087996,
+          "aps": 0.4079673178399362
+        },
+        "TargetScan_Unweighted_ContextPP": {
+          "n": 19340,
+          "pearson_r": 0.3179042962042047,
+          "pearson_r2": 0.1010631415450907,
+          "spearman_rho": 0.21212962317567527,
+          "r2": 0.07946154757973634,
+          "rmse": 0.18245779186014177,
+          "auroc": 0.5722867383693545,
+          "aps": 0.4023949483271592
+        },
+        "GeoTarget_3UTR_matched": {
+          "n": 19340,
+          "pearson_r": 0.3414869509774587,
+          "pearson_r2": 0.11661333768788126,
+          "spearman_rho": 0.19341105115249863,
+          "r2": 0.11089767001888451,
+          "rmse": 0.1793152894634645,
+          "auroc": 0.6092993071542411,
+          "aps": 0.47540398496328906
+        },
+        "miRBind2_3UTR_V4_matched": {
+          "n": 19340,
+          "pearson_r": 0.32042365869575373,
+          "pearson_r2": 0.10267132105197288,
+          "spearman_rho": 0.14639853298102992,
+          "r2": 0.0955762904170897,
+          "rmse": 0.1808537077760869,
+          "auroc": 0.5880056896251574,
+          "aps": 0.4592852229336425
+        }
+      },
+      "four_axis_disjoint_ts_aligned": {
+        "n_pairs": 7250,
+        "n_nonzero_ts8_sites": 917,
+        "TargetScan_Weighted_ContextPP": {
+          "n": 7250,
+          "pearson_r": 0.2974213545161143,
+          "pearson_r2": 0.08845946212220014,
+          "spearman_rho": 0.1935449236347076,
+          "r2": 0.08019346266792016,
+          "rmse": 0.1951994562985951,
+          "auroc": 0.5606177479638043,
+          "aps": 0.41254921113039417
+        },
+        "TargetScan_Unweighted_ContextPP": {
+          "n": 7250,
+          "pearson_r": 0.2792717952863658,
+          "pearson_r2": 0.07799273564246981,
+          "spearman_rho": 0.1897717924355221,
+          "r2": 0.05543168167291812,
+          "rmse": 0.19780945442937545,
+          "auroc": 0.559811243490019,
+          "aps": 0.40757034885945254
+        },
+        "GeoTarget_3UTR_matched": {
+          "n": 7250,
+          "pearson_r": 0.29351613105704727,
+          "pearson_r2": 0.08615171919069775,
+          "spearman_rho": 0.16291072611712565,
+          "r2": 0.07957330224536352,
+          "rmse": 0.19526524979677343,
+          "auroc": 0.585403063027632,
+          "aps": 0.46436478629322925
+        },
+        "miRBind2_3UTR_V4_matched": {
+          "n": 7250,
+          "pearson_r": 0.272168896918756,
+          "pearson_r2": 0.07407590844997243,
+          "spearman_rho": 0.12428764482731275,
+          "r2": 0.06538169346919465,
+          "rmse": 0.19676484120113105,
+          "auroc": 0.5719051362205315,
+          "aps": 0.45635774796771167
+        }
+      },
+      "four_axis_strict_seedless_ts_aligned": {
+        "n_pairs": 4326,
+        "n_nonzero_ts8_sites": 55,
+        "TargetScan_Weighted_ContextPP": {
+          "n": 4326,
+          "pearson_r": -0.027417651656943657,
+          "pearson_r2": 0.0007517276223815053,
+          "spearman_rho": 0.0006688045637891222,
+          "r2": -0.026773384167276815,
+          "rmse": 0.17846193397879057,
+          "auroc": 0.5003725991219865,
+          "aps": 0.297608511419892
+        },
+        "TargetScan_Unweighted_ContextPP": {
+          "n": 4326,
+          "pearson_r": -0.0031779400643378135,
+          "pearson_r2": 1.0099303052523425e-05,
+          "spearman_rho": 0.007635527947715933,
+          "r2": -0.04713777260697016,
+          "rmse": 0.18022299672043696,
+          "auroc": 0.5011325119604062,
+          "aps": 0.29714745178115726
+        },
+        "GeoTarget_3UTR_matched": {
+          "n": 4326,
+          "pearson_r": 0.05507575664130221,
+          "pearson_r2": 0.0030333389696119446,
+          "spearman_rho": 0.03806090632331589,
+          "r2": -0.005220965638613739,
+          "rmse": 0.17657900401082055,
+          "auroc": 0.5186961077978394,
+          "aps": 0.3137836196266178
+        },
+        "miRBind2_3UTR_V4_matched": {
+          "n": 4326,
+          "pearson_r": 0.001784676395304663,
+          "pearson_r2": 3.1850698359576455e-06,
+          "spearman_rho": -0.026438217168046153,
+          "r2": -0.01810159751138718,
+          "rmse": 0.17770672094543633,
+          "auroc": 0.49851753659775544,
+          "aps": 0.3078752652686517
+        }
+      }
+    },
+    "webb6_wcr_gt_vs_ts8_aligned": {
+      "all_12_mirnas_ts_aligned": {
+        "delta_pearson_r": {
+          "estimate": 0.0028675003688334037,
+          "g_mirna": 12,
+          "g_gene": 1934,
+          "n_pairs": 23208,
+          "n_cells": 23208,
+          "se_cgm_v3": 0.008516953065872888,
+          "se_mirna_1way": 0.008583752099036812,
+          "se_gene_1way": 0.007122695362118108,
+          "t_obs_cgm_v3": 0.33668148064868064,
+          "t_obs_mirna_1way": 0.33406141460622657,
+          "p_webb6_wcr_cgm_v3": 0.7799,
+          "p_webb6_wcr_mirna_1way": 0.7805,
+          "p_cgm_t_df_g1_minus_1": 0.7426927314786009,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 1.985765801856982,
+          "t_boot_q99_abs": 2.504486469026203
+        },
+        "delta_spearman_rho": {
+          "estimate": 0.003291659596548868,
+          "g_mirna": 12,
+          "g_gene": 1934,
+          "n_pairs": 23208,
+          "n_cells": 23208,
+          "se_cgm_v3": 0.030298419731292454,
+          "se_mirna_1way": 0.030319442854676755,
+          "se_gene_1way": 0.006907163141720253,
+          "t_obs_cgm_v3": 0.10864129633629754,
+          "t_obs_mirna_1way": 0.10856596581691909,
+          "p_webb6_wcr_cgm_v3": 0.9156,
+          "p_webb6_wcr_mirna_1way": 0.9156,
+          "p_cgm_t_df_g1_minus_1": 0.9154434522121834,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 2.200994415465242,
+          "t_boot_q99_abs": 3.105131249050623
+        },
+        "delta_r2": {
+          "estimate": 0.004581290304755208,
+          "g_mirna": 12,
+          "g_gene": 1934,
+          "n_pairs": 23208,
+          "n_cells": 23208,
+          "se_cgm_v3": 0.0058933203314620675,
+          "se_mirna_1way": 0.005940669161187691,
+          "se_gene_1way": 0.005162894724201833,
+          "t_obs_cgm_v3": 0.7773699794150916,
+          "t_obs_mirna_1way": 0.7711741186811507,
+          "p_webb6_wcr_cgm_v3": 0.4707,
+          "p_webb6_wcr_mirna_1way": 0.4733,
+          "p_cgm_t_df_g1_minus_1": 0.4533348004339288,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 2.1022135027003386,
+          "t_boot_q99_abs": 2.823313366352321
+        }
+      },
+      "seed_disjoint_10_mirnas_ts_aligned": {
+        "delta_pearson_r": {
+          "estimate": -0.0005424718384316983,
+          "g_mirna": 10,
+          "g_gene": 1934,
+          "n_pairs": 19340,
+          "n_cells": 19340,
+          "se_cgm_v3": 0.010518399300412921,
+          "se_mirna_1way": 0.010709383604379957,
+          "se_gene_1way": 0.00779447207931493,
+          "t_obs_cgm_v3": -0.051573611434432086,
+          "t_obs_mirna_1way": -0.05065388060334644,
+          "p_webb6_wcr_cgm_v3": 0.9666,
+          "p_webb6_wcr_mirna_1way": 0.9672,
+          "p_cgm_t_df_g1_minus_1": 0.9599949809682772,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 1.9429831573653458,
+          "t_boot_q99_abs": 2.3247049596265525
+        },
+        "delta_spearman_rho": {
+          "estimate": -0.02422841167336408,
+          "g_mirna": 10,
+          "g_gene": 1934,
+          "n_pairs": 19340,
+          "n_cells": 19340,
+          "se_cgm_v3": 0.03429622290608017,
+          "se_mirna_1way": 0.03433345445141445,
+          "se_gene_1way": 0.007601453746822687,
+          "t_obs_cgm_v3": -0.7064454805916477,
+          "t_obs_mirna_1way": -0.7056794039658871,
+          "p_webb6_wcr_cgm_v3": 0.5201,
+          "p_webb6_wcr_mirna_1way": 0.5205,
+          "p_cgm_t_df_g1_minus_1": 0.49779076734596894,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 2.1936610279270714,
+          "t_boot_q99_abs": 3.059113703728034
+        },
+        "delta_r2": {
+          "estimate": 0.002890089693464581,
+          "g_mirna": 10,
+          "g_gene": 1934,
+          "n_pairs": 19340,
+          "n_cells": 19340,
+          "se_cgm_v3": 0.006954515566031141,
+          "se_mirna_1way": 0.00709081735207029,
+          "se_gene_1way": 0.005302837313091277,
+          "t_obs_cgm_v3": 0.41557023864912,
+          "t_obs_mirna_1way": 0.4075820247465221,
+          "p_webb6_wcr_cgm_v3": 0.6825,
+          "p_webb6_wcr_mirna_1way": 0.6889,
+          "p_cgm_t_df_g1_minus_1": 0.6874576037258737,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 2.1437064448623535,
+          "t_boot_q99_abs": 2.6693250811177953
+        }
+      },
+      "four_axis_disjoint_ts_aligned": {
+        "delta_pearson_r": {
+          "estimate": -0.0039052234590670355,
+          "g_mirna": 10,
+          "g_gene": 725,
+          "n_pairs": 7250,
+          "n_cells": 7250,
+          "se_cgm_v3": 0.0178829086952661,
+          "se_mirna_1way": 0.018338972881218902,
+          "se_gene_1way": 0.012014379048984527,
+          "t_obs_cgm_v3": -0.2183774197818732,
+          "t_obs_mirna_1way": -0.21294668378436876,
+          "p_webb6_wcr_cgm_v3": 0.7929,
+          "p_webb6_wcr_mirna_1way": 0.7976,
+          "p_cgm_t_df_g1_minus_1": 0.8320064100544603,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 1.9964777575518855,
+          "t_boot_q99_abs": 2.4273139481810007
+        },
+        "delta_spearman_rho": {
+          "estimate": -0.030634197517581997,
+          "g_mirna": 10,
+          "g_gene": 725,
+          "n_pairs": 7250,
+          "n_cells": 7250,
+          "se_cgm_v3": 0.030103074084693954,
+          "se_mirna_1way": 0.030074250597803838,
+          "se_gene_1way": 0.012676291999015692,
+          "t_obs_cgm_v3": -1.017643494860151,
+          "t_obs_mirna_1way": -1.018618815386843,
+          "p_webb6_wcr_cgm_v3": 0.344,
+          "p_webb6_wcr_mirna_1way": 0.3428,
+          "p_cgm_t_df_g1_minus_1": 0.335422301654257,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 2.283867844938773,
+          "t_boot_q99_abs": 3.3624575030824437
+        },
+        "delta_r2": {
+          "estimate": -0.0006201604225566003,
+          "g_mirna": 10,
+          "g_gene": 725,
+          "n_pairs": 7250,
+          "n_cells": 7250,
+          "se_cgm_v3": 0.008247048154270553,
+          "se_mirna_1way": 0.008636118969130047,
+          "se_gene_1way": 0.007548907645907096,
+          "t_obs_cgm_v3": -0.07519786606744425,
+          "t_obs_mirna_1way": -0.07181008329938184,
+          "p_webb6_wcr_cgm_v3": 0.9543,
+          "p_webb6_wcr_mirna_1way": 0.9563,
+          "p_cgm_t_df_g1_minus_1": 0.9417022483348835,
+          "n_boot": 9999,
+          "n_nonpos_cgm_draws": 0,
+          "t_boot_q95_abs": 1.950830829524124,
+          "t_boot_q99_abs": 2.403342175945094
+        }
+      }
+    }
+  },
+  "scanmir_scale_invariant_r2": {
+    "HeLa_McGeary2019": {
+      "scanMiR_centered_log2": {
+        "full": {
+          "pearson_r": 0.24020726322135552,
+          "pearson_r2": 0.057699529304293576,
+          "uncalibrated_r2": -1.0926870632160712,
+          "spearman_rho": 0.18789497035913844,
+          "auroc": 0.5882670615897483
+        },
+        "strictly_utr_disjoint": {
+          "pearson_r": 0.22352110825983604,
+          "pearson_r2": 0.04996168583770534,
+          "uncalibrated_r2": -1.2428902554739754,
+          "spearman_rho": 0.1773040137092237,
+          "auroc": 0.5821033592440661
+        },
+        "ts_aligned": {
+          "pearson_r": 0.2381294433510718,
+          "pearson_r2": 0.05670563179069132,
+          "uncalibrated_r2": -0.9985119879046267,
+          "spearman_rho": 0.18522560708858024,
+          "auroc": 0.5867809787500888
+        },
+        "ts_aligned_utr_disjoint": {
+          "pearson_r": 0.22139637824087466,
+          "pearson_r2": 0.04901635629817644,
+          "uncalibrated_r2": -1.124242861149674,
+          "spearman_rho": 0.17437342399561495,
+          "auroc": 0.5807757018590681
+        },
+        "canonical_7_8mer": {
+          "pearson_r": 0.23557320481236083,
+          "pearson_r2": 0.0554947348255665,
+          "uncalibrated_r2": -1.5446644314677864,
+          "spearman_rho": 0.23309682389494624,
+          "auroc": 0.6061756825494432
+        },
+        "marginal_6mer": {
+          "pearson_r": 0.10091387565752834,
+          "pearson_r2": 0.01018361030022309,
+          "uncalibrated_r2": -1.1527421891122644,
+          "spearman_rho": 0.1113783233986834,
+          "auroc": 0.5391959821087515
+        },
+        "strict_seedless": {
+          "pearson_r": 0.06153907693310044,
+          "pearson_r2": 0.003787057989778055,
+          "uncalibrated_r2": -0.852160544269069,
+          "spearman_rho": 0.0673430141970386,
+          "auroc": 0.5080392284293135
+        },
+        "disjoint_canonical_7_8mer": {
+          "pearson_r": 0.2246520096933573,
+          "pearson_r2": 0.0504685254592643,
+          "uncalibrated_r2": -1.717024029747702,
+          "spearman_rho": 0.21924541008985726,
+          "auroc": 0.6000229510652559
+        },
+        "disjoint_marginal_6mer": {
+          "pearson_r": 0.087760255004523,
+          "pearson_r2": 0.007701862358458904,
+          "uncalibrated_r2": -1.2810636945736666,
+          "spearman_rho": 0.0946468421826211,
+          "auroc": 0.5298032149299055
+        },
+        "disjoint_strict_seedless": {
+          "pearson_r": 0.049892541236731536,
+          "pearson_r2": 0.0024892656710589567,
+          "uncalibrated_r2": -0.934736367960697,
+          "spearman_rho": 0.0598578123541603,
+          "auroc": 0.5033544749069763
+        }
+      },
+      "scanMiR_raw_log2": {
+        "full": {
+          "pearson_r": 0.19555744279948328,
+          "pearson_r2": 0.03824271343427318,
+          "uncalibrated_r2": -6.589456838559976,
+          "spearman_rho": 0.1331016354757791,
+          "auroc": 0.5833002896584472
+        },
+        "strictly_utr_disjoint": {
+          "pearson_r": 0.18808981683518483,
+          "pearson_r2": 0.03537777919709338,
+          "uncalibrated_r2": -7.66773597779788,
+          "spearman_rho": 0.13258242710707197,
+          "auroc": 0.5815591753696995
+        },
+        "ts_aligned": {
+          "pearson_r": 0.20416104130332094,
+          "pearson_r2": 0.04168173078605632,
+          "uncalibrated_r2": -5.918604846570539,
+          "spearman_rho": 0.1270544397969092,
+          "auroc": 0.5857235998375623
+        },
+        "ts_aligned_utr_disjoint": {
+          "pearson_r": 0.1962138305057319,
+          "pearson_r2": 0.03849986728173209,
+          "uncalibrated_r2": -6.776006477414037,
+          "spearman_rho": 0.1280166161058584,
+          "auroc": 0.5855305562377491
+        },
+        "canonical_7_8mer": {
+          "pearson_r": 0.08744068753702461,
+          "pearson_r2": 0.00764587383694757,
+          "uncalibrated_r2": -13.516800253718399,
+          "spearman_rho": 0.08046076659521091,
+          "auroc": 0.5341168132883787
+        },
+        "marginal_6mer": {
+          "pearson_r": 0.031014529519921147,
+          "pearson_r2": 0.0009619010413420602,
+          "uncalibrated_r2": -5.8814801579274585,
+          "spearman_rho": 0.02345589799690075,
+          "auroc": 0.5151516547098582
+        },
+        "strict_seedless": {
+          "pearson_r": -0.04752380574087162,
+          "pearson_r2": 0.0022585121120961026,
+          "uncalibrated_r2": -0.686010417421614,
+          "spearman_rho": -0.04622778064400764,
+          "auroc": 0.4850388455413179
+        },
+        "disjoint_canonical_7_8mer": {
+          "pearson_r": 0.09975302176214015,
+          "pearson_r2": 0.009950665350678007,
+          "uncalibrated_r2": -15.410990580852264,
+          "spearman_rho": 0.08845149669730222,
+          "auroc": 0.5387444770998304
+        },
+        "disjoint_marginal_6mer": {
+          "pearson_r": 0.03383458816161357,
+          "pearson_r2": 0.001144779356066001,
+          "uncalibrated_r2": -6.335418112554249,
+          "spearman_rho": 0.027415254866196243,
+          "auroc": 0.5117705959551894
+        },
+        "disjoint_strict_seedless": {
+          "pearson_r": -0.04419931250295778,
+          "pearson_r2": 0.0019535792257341198,
+          "uncalibrated_r2": -0.736399665748313,
+          "spearman_rho": -0.03783106650442802,
+          "auroc": 0.4882640062496694
+        }
+      }
+    },
+    "HEK293FT_GSE140218": {
+      "scanMiR_centered_log2": {
+        "all_12_mirnas": {
+          "pearson_r": 0.29932140372108396,
+          "pearson_r2": 0.08959330272556013,
+          "uncalibrated_r2": -0.5944131181704906,
+          "spearman_rho": 0.22526942980924428,
+          "auroc": 0.6194820121623873
+        },
+        "seed_disjoint_10_mirnas": {
+          "pearson_r": 0.3034074283855663,
+          "pearson_r2": 0.09205606759954253,
+          "uncalibrated_r2": -0.4764910922536869,
+          "spearman_rho": 0.22953562980609118,
+          "auroc": 0.6241958715530154
+        },
+        "four_axis_disjoint": {
+          "pearson_r": 0.2648225634777993,
+          "pearson_r2": 0.07013099012695305,
+          "uncalibrated_r2": -0.5326802074223873,
+          "spearman_rho": 0.20975943421907484,
+          "auroc": 0.6075975204802131
+        },
+        "four_axis_canonical_7_8mer": {
+          "pearson_r": 0.27884973998157314,
+          "pearson_r2": 0.07775717748779096,
+          "uncalibrated_r2": -0.9427658455631505,
+          "spearman_rho": 0.27522778243102536,
+          "auroc": 0.638095238095238
+        },
+        "four_axis_marginal_6mer": {
+          "pearson_r": 0.1474986363337252,
+          "pearson_r2": 0.02175584772030852,
+          "uncalibrated_r2": -0.5874642812212758,
+          "spearman_rho": 0.13613017165761904,
+          "auroc": 0.5584742903169627
+        },
+        "four_axis_strict_seedless": {
+          "pearson_r": 0.10204533519741069,
+          "pearson_r2": 0.010413250435551904,
+          "uncalibrated_r2": -0.45948560381649783,
+          "spearman_rho": 0.12279189434257418,
+          "auroc": 0.5663481063596477
+        }
+      },
+      "scanMiR_raw_log2": {
+        "all_12_mirnas": {
+          "pearson_r": 0.2252824143664764,
+          "pearson_r2": 0.05075216622278877,
+          "uncalibrated_r2": -2.508239492002144,
+          "spearman_rho": 0.14072928106557112,
+          "auroc": 0.5897028982260296
+        },
+        "seed_disjoint_10_mirnas": {
+          "pearson_r": 0.23475711028510826,
+          "pearson_r2": 0.055110900829414486,
+          "uncalibrated_r2": -2.26122064423756,
+          "spearman_rho": 0.15692017761358326,
+          "auroc": 0.5981449614736977
+        },
+        "four_axis_disjoint": {
+          "pearson_r": 0.20616563386288078,
+          "pearson_r2": 0.042504268586083416,
+          "uncalibrated_r2": -2.3925970595818495,
+          "spearman_rho": 0.14571055695344284,
+          "auroc": 0.5790507844413225
+        },
+        "four_axis_canonical_7_8mer": {
+          "pearson_r": 0.1185235426114041,
+          "pearson_r2": 0.014047830153157324,
+          "uncalibrated_r2": -5.867122990996467,
+          "spearman_rho": 0.11474256968635681,
+          "auroc": 0.553061568061568
+        },
+        "four_axis_marginal_6mer": {
+          "pearson_r": 0.04915152260166122,
+          "pearson_r2": 0.0024158721740616135,
+          "uncalibrated_r2": -3.4345876273661764,
+          "spearman_rho": 0.04129481333556823,
+          "auroc": 0.5150568181818183
+        },
+        "four_axis_strict_seedless": {
+          "pearson_r": 0.02304984529878642,
+          "pearson_r2": 0.0005312953682979864,
+          "uncalibrated_r2": -0.3211544171937035,
+          "spearman_rho": 0.04303217378446304,
+          "auroc": 0.5206237196703418
+        }
+      }
+    }
+  },
+  "scanmir_verified_r_source_formula": {
+    "package_version": "scanMiR 1.12.0 + scanMiRData 1.12.0 (R 4.4.2)",
+    "exact_expression": "repression = log2(1 + exp(b) * N_bg) - log2(1 + exp(b) * N)",
+    "default_b": 0.5735,
+    "exp_b": 1.774466829396249,
+    "ratio_exp_b_over_b": 3.09410083591325,
+    "note": "Verified verbatim from scanMiR:::.aggregate_miRNA: output is natively base-2 log2 with N_bg subtraction, while default b=0.5735 is passed through exp(b)=1.7745 (3.094x linear b), explaining amplitude over-dispersion and negative uncalibrated R^2."
+  }
+}

@@ -1,0 +1,75 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.3pt}
+\caption{Stage~2 mechanistic validation, controls, and full-UTR latency: (A) 9-variant aggregator and input-representation ablation (3-seed ensembles, adding \texttt{No 10D Aux} and \texttt{Random Stage-1 Weights}); (B) long-UTR ($>2\text{kb}$, $N=17{,}353$) coverage extension; (C) zero-test-seed cross-stage control and 4-column OLS calibration mechanism ($\overline{\hat{y}}, \text{SD}(\hat{y}), \alpha, \beta$); (D) cross-cell-type evaluation on 12 HEK293FT transfections (\texttt{GSE140218}, $N=23{,}208$ pairs, with verified \texttt{scanMiR}); and (E) measured wall-clock full-UTR latency on representative 1kb--3kb UTRs.}
+\label{tab:stage2_controls}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrccccc}
+\toprule
+\multicolumn{7}{l}{\textbf{Part A: Stage~2 Aggregator \& Input Representation Ablation (3-Seed Ensembles on \texttt{McGeary2019} HeLa)}} \\
+\textbf{Variant} & \textbf{Params} & \textbf{Full $r$} & \textbf{Full $R^2$} & \textbf{Disj.\ $r$} & \textbf{Disj.\ $R^2$} & \textbf{Disj.\ AUROC} \\
+\midrule
+\textbf{Full GeoTarget-RNA-3UTR} & \textbf{454,781} & \textbf{0.3110} & \textbf{0.0852} & \textbf{0.2980} & \textbf{0.0714} & \textbf{0.6145} \\
+No Gated Additive Branch & 421,757 & 0.3102 & 0.0776 & 0.2976 & 0.0621 & 0.6137 \\
+No Multi-Head Attention & 410,901 & 0.3056 & 0.0696 & 0.2931 & 0.0542 & 0.6131 \\
+No Max-Pooling Branch & 434,109 & 0.3076 & 0.0775 & 0.2950 & 0.0639 & 0.6117 \\
+No Local Conv1D (k=3,5) & 159,101 & 0.3053 & 0.0777 & 0.2902 & 0.0619 & 0.6128 \\
+Gated Additive Only & 390,229 & 0.3062 & 0.0750 & 0.2935 & 0.0596 & 0.6137 \\
+Multi-Head Attention Only & 401,085 & 0.3060 & 0.0731 & 0.2930 & 0.0575 & 0.6142 \\
+No 10D Local Aux (256D Emb. Only) & 452,841 & 0.3038 & 0.0782 & 0.2897 & 0.0632 & 0.6126 \\
+Random Stage-1 Weights (Untrained CNN) & 454,781 & 0.2853 & 0.0638 & 0.2710 & 0.0496 & 0.5902 \\
+\midrule
+\multicolumn{7}{l}{\textbf{Part B: Long-UTR Coverage Extension ($>2\text{kb}$ Subset) \& Part C: Zero-Test-Seed Cross-Stage Control}} \\
+\textbf{Control / Evaluation Regime} & \textbf{$N$} & \textbf{Pearson $r$} & \textbf{Spearman $\rho$} & \textbf{$R^2$} & \textbf{RMSE} & \textbf{AUROC} \\
+\midrule
+Long UTRs (>2kb): GeoTarget-3UTR (2kb cap) & 17,353 & 0.2858 & 0.2433 & 0.0640 & 0.2194 & 0.6274 \\
+\textbf{Long UTRs (>2kb): GeoTarget-3UTR (3kb cap)} & 17,353 & \textbf{0.3001} & \textbf{0.2564} & \textbf{0.0730} & \textbf{0.2184} & \textbf{0.6334} \\
+Long UTRs (>2kb): miRBind2-3UTR V4 (3kb cap) & 17,353 & 0.2818 & 0.2140 & 0.0724 & 0.2184 & 0.6127 \\
+\textbf{Zero-Test-Seed Stage 1 -> Stage 2 (Full HeLa)} & 54,920 & \textbf{0.3023} & \textbf{0.2145} & \textbf{0.0907} & \textbf{0.1949} & \textbf{0.6089} \\
+\textbf{Zero-Test-Seed Stage 1 -> Stage 2 (UTR-Disj.)} & 33,446 & \textbf{0.2915} & \textbf{0.2075} & \textbf{0.0839} & \textbf{0.1976} & \textbf{0.6054} \\
+\midrule
+\multicolumn{7}{l}{\textbf{Part C (Cont.): Zero-Test-Seed OLS Calibration Mechanism ($y = \alpha + \beta\hat{y}$, Confirming 24.1\%--25.0\% SD Shrinkage)}} \\
+\textbf{Cohort / Model} & \textbf{$\overline{\hat{y}}$} & \textbf{$\text{SD}(\hat{y})$} & \textbf{OLS $\alpha$} & \textbf{OLS $\beta$} & \textbf{$R^2$ Ret.\ (\%)} & \textbf{SD Shrink (\%)} \\
+\midrule
+Full HeLa: GeoTarget Std (3S) & -0.0174 & 0.0775 & 0.0138 & 0.8199 & 88.0 & 0.0 \\
+\textbf{Full HeLa: GeoTarget Zero-Seed (3S)} & -0.0046 & \textbf{0.0588} & 0.0045 & \textbf{1.0505} & \textbf{99.3} & \textbf{24.1} \\
+Full HeLa: miRBind2-3UTR V4 & -0.0077 & 0.0937 & 0.0048 & 0.6685 & 74.1 & -20.9 \\
+UTR-Disj.: GeoTarget Std (3S) & -0.0188 & 0.0799 & 0.0158 & 0.7698 & 80.4 & 0.0 \\
+\textbf{UTR-Disj.: GeoTarget Zero-Seed (3S)} & -0.0054 & \textbf{0.0599} & 0.0068 & \textbf{1.0041} & \textbf{98.7} & \textbf{25.0} \\
+UTR-Disj.: miRBind2-3UTR V4 & -0.0084 & 0.0933 & 0.0067 & 0.6381 & 65.2 & -16.7 \\
+\midrule
+\multicolumn{7}{l}{\textbf{Part D: Cross-Cell-Type Generalization on 12 HEK293FT Transfections (\texttt{GSE140218}, Zero Retraining)}} \\
+\textbf{HEK293FT Cohort / Model} & \textbf{$N$} & \textbf{Pearson $r$} & \textbf{Spearman $\rho$} & \textbf{$R^2$} & \textbf{RMSE} & \textbf{AUROC} \\
+\midrule
+\textbf{All 12 miRNAs: GeoTarget-RNA-3UTR} & 23,208 & \textbf{0.3625} & \textbf{0.2301} & \textbf{0.1266} & \textbf{0.1771} & \textbf{0.6270} \\
+All 12 miRNAs: TargetScan 7/8 Wt. C++ & 23,208 & 0.3597 & 0.2268 & 0.1220 & 0.1776 & 0.5754 \\
+All 12 miRNAs: miRBind2-3UTR V4 & 23,208 & 0.3472 & 0.1978 & 0.0946 & 0.1803 & 0.6099 \\
+All 12 miRNAs: scanMiR (Centered log2) & 23,208 & 0.2993 & 0.2253 & -0.5944 & 0.2393 & 0.6195 \\
+All 12 miRNAs: scanMiR (Raw log2) & 23,208 & 0.2253 & 0.1407 & -2.5082 & 0.3550 & 0.5897 \\
+\textbf{10 Seed-Disjoint: GeoTarget-RNA-3UTR} & 19,340 & \textbf{0.3415} & \textbf{0.1934} & \textbf{0.1109} & \textbf{0.1793} & \textbf{0.6093} \\
+10 Seed-Disjoint: TargetScan 7/8 Wt. C++ & 19,340 & 0.3420 & 0.2176 & 0.1080 & 0.1796 & 0.5717 \\
+10 Seed-Disjoint: miRBind2-3UTR V4 & 19,340 & 0.3204 & 0.1464 & 0.0956 & 0.1809 & 0.5880 \\
+10 Seed-Disjoint: scanMiR (Centered log2) & 19,340 & 0.3034 & 0.2295 & -0.4765 & 0.2311 & 0.6242 \\
+10 Seed-Disjoint: scanMiR (Raw log2) & 19,340 & 0.2348 & 0.1569 & -2.2612 & 0.3434 & 0.5981 \\
+\textbf{4-Axis Seed+UTR Disj.: GeoTarget-RNA-3UTR} & 7,250 & \textbf{0.2935} & \textbf{0.1629} & \textbf{0.0796} & \textbf{0.1953} & \textbf{0.5854} \\
+4-Axis Seed+UTR Disj.: TargetScan 7/8 Wt. C++ & 7,250 & 0.2974 & 0.1935 & 0.0802 & 0.1952 & 0.5606 \\
+4-Axis Seed+UTR Disj.: miRBind2-3UTR V4 & 7,250 & 0.2722 & 0.1243 & 0.0654 & 0.1968 & 0.5719 \\
+4-Axis Seed+UTR Disj.: scanMiR (Centered log2) & 7,250 & 0.2648 & 0.2098 & -0.5327 & 0.2520 & 0.6076 \\
+\textbf{4-Axis Strict Seedless: GeoTarget-RNA-3UTR} & 4,326 & \textbf{0.0551} & \textbf{0.0381} & \textbf{-0.0052} & \textbf{0.1766} & \textbf{0.5187} \\
+4-Axis Strict Seedless: TargetScan 7/8 Wt. C++ & 4,326 & -0.0274 & 0.0007 & -0.0268 & 0.1785 & 0.5004 \\
+4-Axis Strict Seedless: miRBind2-3UTR V4 & 4,326 & 0.0018 & -0.0264 & -0.0181 & 0.1777 & 0.4985 \\
+4-Axis Strict Seedless: scanMiR (Centered log2) & 4,326 & 0.1020 & 0.1228 & -0.4595 & 0.2128 & 0.5663 \\
+\midrule
+\multicolumn{7}{l}{\textbf{Part E: Measured Stage~2 Full-UTR Wall-Clock Latency (ms/UTR; Real \texttt{McGeary2019} UTRs, 10 UTRs/Bracket)}} \\
+\textbf{UTR Length Bracket} & \textbf{Mean Win.} & \textbf{Concat Fold*} & \textbf{Tgt.\ Fold (Ref.)$\dagger$} & \textbf{GT NN (48t)} & \textbf{GT Total (1t)} & \textbf{MB2 V4 (1t)} \\
+\midrule
+1kb UTR & 39.7 & 165.46 & 58.30 & 119.02 & 1449.02 & 75.24 \\
+2kb UTR & 78.4 & 328.95 & 115.27 & 158.47 & 2936.35 & 76.76 \\
+3kb UTR (2kb training cap) & 79.0 & 345.87 & 120.54 & 151.20 & 2987.18 & 66.52 \\
+3kb UTR (3kb inference cap) & 118.7 & 515.62 & 179.58 & 207.92 & 4408.71 & 114.84 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip\raggedright\footnotesize Part~D \texttt{TargetScan 7/8 Wt.\ C++} aligns 1,934/1,934 (100\%) human transcripts across all 12/12 miRNA families via official \texttt{Summary\_Counts.all\_predictions} (conserved + nonconserved, fillzero). Scale-invariant Pearson $r^2$ for panel-centered \texttt{scanMiR 1.12.0} is 0.0896 (All-12), 0.0921 (10 Seed-Disjoint, where \texttt{scanMiR} leads in $\rho$ and AUROC), and 0.0701 (4-Axis Disjoint). *In Part~E, \texttt{Stage2WindowEncoder} freezes \texttt{v26} clean-room pre-FiLM \texttt{NoGraph.encode\_duplex} + \texttt{DuplexOnly} (executing \textbf{zero} 6D \texttt{RNAduplexfold} [$226.88$--$639.00$\,ms/UTR saved] and \textbf{zero} stubbed FiLM inputs) and runs pair-specific \textbf{non-amortizable} \texttt{concat RNAfold(win\_50+miRNA)} ($4.17$--$4.38$\,ms/win; 919--2,864 CPU-h per 20M genome-wide pairs). $\dagger$Target-only \texttt{RNAfold} ($1.47$--$1.53$\,ms/win) is shown strictly as an amortizable reference not currently invoked by Stage~2. \texttt{miRBind2-3UTR V4} is effectively single-threaded ($75.09$--$114.71$\,ms at 48t vs.\ $75.24$--$114.84$\,ms at 1t), whereas \texttt{GeoTarget} NN scales from $1{,}283.55$--$3{,}893.09$\,ms (1t) to $119.02$--$207.92$\,ms (48t).
+\end{table*}

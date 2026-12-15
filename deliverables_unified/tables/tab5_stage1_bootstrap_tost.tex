@@ -1,0 +1,40 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{miRNA-clustered paired bootstrap ($B = 2{,}000$ cluster resamples), joint step-down Holm--Bonferroni correction across all $m=23$ Stage~1 comparisons (eliminating ad-hoc family splitting), and complete dual TOST equivalence ($\pm 0.005$ and $\pm 0.01$ APS). Under the tighter $\pm 0.005$ APS band, clean-room \texttt{v26 NoGraph (5S)} vs.\ \texttt{miRBind2} fails formal equivalence ($p = 0.3048$).}
+\label{tab:stage1_bootstrap}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Paired Comparison [Dataset]} & \textbf{$\Delta$APS} & \textbf{95\% Clustered CI} & \textbf{Raw $p$} & \textbf{Joint Holm $p$} & \textbf{TOST ($\pm 0.5\%$)} & \textbf{TOST ($\pm 1\%$)} \\
+\midrule
+v5 LUPI 6D vs. v1 Native 6D [Manakov] & +0.0355 & $[+0.0293,\; +0.0439]$ & 0.0005 & 0.0160 & 1.0000 & 1.0000 \\
+v5 LUPI 6D vs. v5 Native 6D [Manakov] & +0.0020 & $[+0.0006,\; +0.0034]$ & 0.0075 & 0.1429 & 0.0010 & 0.0005 \\
+NoGraph (5S, Tier 2) vs. Full v5 (3S) [Manakov] & +0.0003 & $[-0.0002,\; +0.0010]$ & 0.2404 & 1.0000 & 0.0005 & 0.0005 \\
+\midrule
+v26 NoGraph (5S) vs. miRBind2 [Manakov] & -0.0034 & $[-0.0090,\; +0.0000]$ & 0.0535 & 0.5262 & 0.3048 & 0.0115 \\
+v26 NoGraph (S42) vs. miRBind2 [Manakov] & -0.0044 & $[-0.0103,\; -0.0010]$ & 0.0065 & 0.1079 & 0.4383 & 0.0335 \\
+v26 NoGraph (S42) vs. NoGraph Native [Manakov] & +0.0022 & $[+0.0010,\; +0.0039]$ & 0.0025 & 0.0280 & 0.0010 & 0.0005 \\
+v26 NoGraph (S42) vs. FixedTeacher30D [Manakov] & +0.0012 & $[+0.0001,\; +0.0027]$ & 0.0405 & 0.4498 & 0.0005 & 0.0005 \\
+v26 NoGraph (S42) vs. DuplexOnly [Manakov] & +0.0012 & $[-0.0005,\; +0.0027]$ & 0.1474 & 0.8676 & 0.0005 & 0.0005 \\
+v26 NoGraph (S42) vs. NoPhysics [Manakov] & +0.0003 & $[-0.0014,\; +0.0016]$ & 0.7571 & 1.0000 & 0.0005 & 0.0005 \\
+v26 NoGraph (S42) vs. miRBenchCNN [Manakov] & +0.0098 & $[+0.0042,\; +0.0163]$ & 0.0005 & 0.0520 & 0.9500 & 0.4698 \\
+v26 NoGraph (S42) vs. Physics6D [Manakov] & +0.0358 & $[+0.0284,\; +0.0452]$ & 0.0005 & 0.0160 & 1.0000 & 1.0000 \\
+\midrule
+\textbf{MB-NoGraph (4S) vs. miRBind2 (v7) [Manakov]} & \textbf{+0.0082} & $[+0.0053,\; +0.0098]$ & \textbf{0.0005} & \textbf{0.0115} & 0.9855 & 0.0155 \\
+\textbf{MB-NoGraph (S42) vs. miRBind2 (v7) [Manakov]} & \textbf{+0.0067} & $[+0.0034,\; +0.0085]$ & \textbf{0.0005} & \textbf{0.0115} & 0.8131 & 0.0005 \\
+\textbf{MB-DuplexOnly (S42) vs. miRBind2 (v7) [Manakov]} & \textbf{+0.0062} & $[+0.0025,\; +0.0083]$ & \textbf{0.0005} & \textbf{0.0115} & 0.7056 & 0.0005 \\
+\textbf{MB-NoGraph (4S) vs. miRBind2 (v5) [Manakov]} & \textbf{+0.0051} & $[+0.0018,\; +0.0072]$ & \textbf{0.0005} & \textbf{0.0115} & 0.4828 & 0.0005 \\
+MB-NoGraph (S42) vs. miRBind2 (v5) [Manakov] & +0.0036 & $[-0.0001,\; +0.0058]$ & 0.0585 & 0.5262 & 0.1139 & 0.0005 \\
+MB-NoGraph (S42) vs. miRBenchCNN [Manakov] & +0.0178 & $[+0.0120,\; +0.0265]$ & 0.0005 & 0.0115 & 1.0000 & 0.9970 \\
+MB-NoGraph (S42) vs. DuplexOnly [Manakov] & +0.0004 & $[-0.0008,\; +0.0020]$ & 0.5112 & 1.0000 & 0.0005 & 0.0005 \\
+\textbf{MB-NoGraph (S42) vs. Native [Klimentova]} & \textbf{+0.0250} & $[+0.0041,\; +0.0684]$ & \textbf{0.0005} & \textbf{0.0115} & 0.9455 & 0.6577 \\
+MB-NoGraph (S42) vs. v26 NoGraph [Klim. Scale] & +0.0336 & $[+0.0111,\; +0.0739]$ & 0.0005 & 0.0115 & 0.9980 & 0.9850 \\
+MB-NoGraph (4S) vs. miRBind2 (v7) [Klimentova] & +0.0005 & $[-0.0133,\; +0.0119]$ & 0.8481 & 1.0000 & 0.3173 & 0.0695 \\
+MB-NoGraph (4S) vs. miRBind2 (v7) [Hejret] & +0.0015 & $[-0.0065,\; +0.0108]$ & 0.7051 & 1.0000 & 0.2224 & 0.0375 \\
+MB-NoGraph (4S) vs. miRBind2 (v5) [Hejret] & -0.0007 & $[-0.0094,\; +0.0096]$ & 0.8921 & 1.0000 & 0.1774 & 0.0240 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

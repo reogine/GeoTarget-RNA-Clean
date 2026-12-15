@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\caption{Average Precision Score (APS) stratified across Bartel canonical seed classes and non-canonical binding sites on \texttt{Manakov2022\_leftout}, tracking gains from \texttt{v1} through \texttt{v5}, strict \texttt{v26} \texttt{NoGraph}, official \texttt{v5}-trained and \texttt{v7}-retrained \texttt{miRBind2}, and corpus-matched 2.17M \texttt{miRBench v7} \texttt{MB-NoGraph}.}
+\label{tab:seed_strata}
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrccccccccc}
+\toprule
+\textbf{Seed Stratum} & \textbf{$N$} & \textbf{Canon.} & \textbf{Phys6D} & \textbf{v1} & \textbf{miRBenchCNN} & \textbf{v5 LUPI} & \textbf{v26 NoGraph} & \textbf{miRBind2 (v5)} & \textbf{miRBind2 (v7)} & \textbf{MB-NoGraph (4S)} \\
+\midrule
+8mer & 1,406 & 0.9929 & 0.9976 & 0.9981 & 0.9988 & 0.9994 & 0.9991 & 0.9993 & 0.9974 & \textbf{0.9992} \\
+7mer-m8 & 1,470 & 0.9762 & 0.9893 & 0.9842 & 0.9938 & 0.9945 & 0.9951 & 0.9925 & 0.9902 & \textbf{0.9952} \\
+7mer-A1 & 666 & 0.9640 & 0.9795 & 0.9710 & 0.9867 & 0.9844 & 0.9848 & 0.9883 & 0.9835 & \textbf{0.9880} \\
+6mer & 1,277 & 0.8708 & 0.9377 & 0.9348 & 0.9531 & 0.9625 & 0.9624 & 0.9597 & 0.9558 & \textbf{0.9665} \\
+Non-Canonical & 15,235 & 0.3572 & 0.5384 & 0.5456 & 0.5950 & 0.6356 & 0.6358 & 0.6483 & 0.6435 & \textbf{0.6620} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
